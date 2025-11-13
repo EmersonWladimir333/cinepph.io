@@ -1,0 +1,106 @@
+body{
+    display: flex;
+    margin: 0%;
+    padding: 0%;
+    margin-top: 2%;
+}
+
+.m1{
+    position: absolute; padding: 1%; margin-left: 30%; margin-top: 6.5%;
+    background-repeat: no-repeat;
+    background-position: center center;
+    z-index: -1;
+    height: 500px;
+}
+
+.m2{
+    position: fixed;
+    margin-top: -2%;
+    background-color: black;
+    border-bottom: solid aqua ; 
+    width: 100%
+}
+
+.m3{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 0%;
+    margin: 0.5%;
+    font-size: 130%;
+    margin-left: 1%;
+    display: inline-flex; gap: 30%;
+}
+
+.m4{
+    background-color: rgb(29, 28, 28);
+    border-color: aqua;
+    color: aqua;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 90%;
+    width: 23%;
+    padding: 0.3%;
+    border-style: 0.5%;
+    border-radius: 0% 0% 0% 0%;
+    position: fixed; top: 0.6%; right: 7%;
+}
+
+.m5{
+     color: aqua;
+    background-color: rgb(29, 28, 28);
+    border-color: aqua;
+    margin-left: 0.5%;
+    padding: 0.3% 0.3%;
+    border-radius: 30% 0% 30% 0%;
+    position: fixed; top: 0.7%; right: 2%;
+    cursor: pointer;
+}
+
+button:hover{
+    color: white;
+}
+
+.m6{
+    position: fixed;
+    padding: auto;
+    margin-left: 30%;
+    margin-top: 1px;
+    display: flex;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 300%;
+    margin-top: 20px;
+}
+
+.m7{
+    letter-spacing: 10px;
+    color: aqua;
+    -webkit-text-stroke-width: 2.5px;
+    -webkit-text-stroke-color: black;
+    text-shadow: 4px 4px 10px black, 2px 2px 5px aqua;
+    animation-name: m7;
+    animation-duration: 13s;
+    animation-iteration-count: infinite;/*la animacion se repite infinitamente*/
+    animation-timing-function: ease-in-out;/*suavisa la animacion*/
+    animation-duration: 20s; /* 5 segundos */
+    animation-timing-function: linear; /* Movimiento uniforme */
+    animation-iteration-count: infinite; /* Repite hasta el infinito */
+    margin: 0%; /* Margen total*/
+    }
+
+    @keyframes m7{
+
+        0% {
+            transform: translateX(0); /* Empieza sin desplazamiento */
+          }
+          50% {
+            transform: translateX(100px); /* Se mueve 100px a la derecha */
+          }
+          100% {
+            transform: translateX(0); /* Vuelve a la posición inicial */
+          }
+    }
+
+    .m8{
+        font-size: 130%; /* Controla el tamaño de letra */
+        text-indent: 5%; /* Controla la sangría */
+        margin: 5% 3% 0% 4%; /* top, right, bottom, left */
+
+    }
